@@ -1,0 +1,39 @@
+.section .rsrc$01,"dr"
+.balign 4
+root:
+.long 0,0
+.short 0,0,0,2
+.long 3, (icons-root)+0x80000000
+.long 14, (groups-root)+0x80000000
+icons:
+.long 0,0
+.short 0,0,0,1
+.long 1,(iconlang-root)+0x80000000
+iconlang:
+.long 0,0
+.short 0,0,0,1
+.long 1033,iconentry-root
+groups:
+.long 0,0
+.short 0,0,0,1
+.long 101,(grouplang-root)+0x80000000
+grouplang:
+.long 0,0
+.short 0,0,0,1
+.long 1033,groupentry-root
+iconentry:
+.rva icondata
+.long iconend-icondata,0,0
+groupentry:
+.rva groupdata
+.long groupend-groupdata,0,0
+.section .rsrc$02,"dr"
+.balign 4
+icondata:
+.incbin "icon.png"
+iconend:
+.balign 4
+groupdata:
+.incbin "icon_group.bin"
+groupend:
+.balign 4

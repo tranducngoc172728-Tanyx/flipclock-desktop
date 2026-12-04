@@ -1,0 +1,19 @@
+# Build files
+*.exe
+*.test
+*.out
+
+# Build directories
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Windows
+Thumbs.db
+Desktop.ini
